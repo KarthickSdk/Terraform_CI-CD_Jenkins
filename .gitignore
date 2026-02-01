@@ -23,3 +23,15 @@ terraform.rc
 
 #backup files
 *.backup
+
+# aws
+aws
+*.zip
+
+
+.terraform.lock.hcl
+*.log
+*.tfplan
+*.bak
+.vscode/
+.DS_Store
